@@ -2442,3 +2442,9 @@ background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;p
 @media(max-width:860px){.s2-mb-wall{column-count:2;column-gap:16px}.s2-mb-wall>*{margin-bottom:18px}.s2-mb-c{padding:20px}.s2-mb-c h3{font-size:20px}.s2-mb-ppl{grid-template-columns:1fr}}
 @media(max-width:520px){.s2-mb-wall{column-count:1}.s2-mb-ph{max-width:300px;margin-left:auto!important;margin-right:auto!important}}
 .s2-mb .s2-mb-d h3{color:#fff!important}.s2-mb .s2-mb-d h3 .it{color:#FFE8A6!important}.s2-mb .s2-mb-w h3{color:#1F1F1F}
+/* phone section: soft blue gradient panel, set apart from the desktop screens */
+.s2-prod.s2-mb{box-sizing:border-box;margin-top:clamp(110px,12vw,180px);padding:clamp(40px,5.5vw,80px) clamp(20px,4vw,56px) clamp(20px,3vw,44px);border-radius:36px;border:1px solid #DCE6F8;
+background:radial-gradient(900px 420px at 88% -8%,rgba(11,87,208,.13),transparent 62%),radial-gradient(800px 520px at -6% 104%,rgba(110,140,255,.16),transparent 60%),linear-gradient(180deg,#EDF3FE 0%,#F3F6FD 55%,#F8FAFE 100%)}
+.s2-mb .s2-mb-q{background:rgba(255,255,255,.55);border-radius:0 16px 16px 0;padding:18px 20px 18px 22px}
+@media(max-width:860px){.s2-prod.s2-mb{border-radius:24px;padding:32px 16px 12px}}
+.s2-mb-ppl{grid-template-columns:1fr!important;gap:8px}.s2-mb-ppl span{display:flex;align-items:baseline;gap:8px;padding:10px 14px}.s2-mb-ppl b{display:inline;font-size:14px}
