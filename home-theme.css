@@ -2585,3 +2585,11 @@ background:radial-gradient(900px 520px at 85% 0%,rgba(99,102,241,.28),transparen
 }
 @media(max-width:600px){#s2-build .bd-me ul{grid-template-columns:1fr}#s2-build .bd-ty li{grid-template-columns:1fr;gap:6px}#s2-build .bd-pt ol{padding-left:52px}#s2-build .bd-pt li{font-size:12.5px}#s2-build .bd-pt figcaption{flex-direction:column}}
 #s2-build .s2-h,#s2-build h3{color:#fff!important}#s2-build .s2-h .it,#s2-build h3 .it{color:#A5B4FC!important}#s2-build .bd-end h3 .it{color:#FFE8A6!important}
+/* build: tools row instead of who-did-what */
+#s2-build .bd-tools{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:16px 48px;align-items:center;padding:22px 26px;background:rgba(18,24,41,.6);border:1px solid var(--bs);border-radius:20px}
+#s2-build .bd-tools>div{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#s2-build .bd-tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+#s2-build .bd-tools li{padding:7px 13px;border-radius:999px;background:var(--sf2);border:1px solid var(--bst);font-size:13.5px;color:#E6E9F2}
+#s2-build .bd-cp{grid-template-columns:minmax(0,1.6fr) minmax(0,.75fr);align-items:start}
+@media(max-width:860px){#s2-build .bd-tools{grid-template-columns:1fr}#s2-build .bd-cp{grid-template-columns:1fr}}
+#s2-build .bd-ts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}#s2-build .bd-ts .bd-t{margin:0;white-space:nowrap}#s2-build .bd-cg h4{color:#8E97B0}
