@@ -2448,3 +2448,31 @@ background:radial-gradient(900px 420px at 88% -8%,rgba(11,87,208,.13),transparen
 .s2-mb .s2-mb-q{background:rgba(255,255,255,.55);border-radius:0 16px 16px 0;padding:18px 20px 18px 22px}
 @media(max-width:860px){.s2-prod.s2-mb{border-radius:24px;padding:32px 16px 12px}}
 .s2-mb-ppl{grid-template-columns:1fr!important;gap:8px}.s2-mb-ppl span{display:flex;align-items:baseline;gap:8px;padding:10px 14px}.s2-mb-ppl b{display:inline;font-size:14px}
+/* ===== phone section as a story ===== */
+.s2-mb-st{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;counter-reset:none}
+.s2-mb-st>li{position:relative;margin:0}
+.s2-mb-st>li:not(:last-child)::after{content:"→";position:absolute;right:-30px;top:50%;transform:translateY(-50%);font:500 20px/1 Inter,system-ui,sans-serif;color:var(--bl)}
+.s2-mb-sn{position:absolute;top:22px;right:24px;font:500 12px/1 'JetBrains Mono',monospace;color:#B4BCCB}
+.s2-mb-d .s2-mb-sn{color:#6B6F78}
+.s2-mb .s2-mb-lk{margin:56px 0 0;font:500 11px/1.2 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.s2-mb .s2-mb-wall{margin-top:18px}
+.s2-mb-m{background:linear-gradient(160deg,#FFF8E6 0%,#FFFFFF 70%);border:1px solid #F1E2B8;box-shadow:0 12px 32px -24px rgba(138,90,18,.35)}
+.s2-mb-m .s2-mb-k{color:#8A5A12}
+.s2-mb-ph figcaption{flex-wrap:wrap;column-gap:8px;row-gap:2px}
+.s2-mb-ph figcaption b{font-weight:600;color:var(--ik)}
+.s2-mb-ph figcaption em{flex-basis:100%;padding-left:24px;font-style:normal;font-size:13px;color:var(--mu)}
+.s2-mb-end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;align-items:center;margin-top:20px}
+.s2-mb-end .s2-mb-q{margin:0}
+.s2-mb .s2-mb-end .s2-mb-q p{font-size:clamp(22px,2.2vw,28px)}
+@media(max-width:960px){.s2-mb-st{grid-template-columns:1fr;gap:28px}.s2-mb-st>li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-24px;transform:translateX(-50%)}.s2-mb-end{grid-template-columns:1fr}}
+/* ===== results: what changed for the owners ===== */
+.s2-rs{--cb:#D5E0F5;--bl:#0B57D0;--ik:#1F1F1F;--ik2:#4A4D55;--mu:#6B6F78;--hl:#E3E5E9;--sd:#FFE8A6;margin-top:clamp(56px,7vw,96px);grid-column:1/-1}
+.s2-rs .s2-rs-k{margin:0;font:500 11px/1.2 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.s2-rs-g{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.s2-rs-c{display:flex;flex-direction:column;padding:28px 28px 30px;background:#fff;border:1px solid var(--cb);border-radius:22px;box-shadow:0 12px 32px -22px rgba(11,87,208,.35)}
+.s2-rs-n{font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.1em;color:var(--bl)}
+.s2-rs-c h3{margin:14px 0 0;font:700 clamp(22px,2vw,26px)/1.15 Inter,system-ui,sans-serif;letter-spacing:-.025em;color:var(--ik)}
+.s2-rs .s2-rs-c p{margin:12px 0 0;font-size:15.5px;line-height:1.6;color:var(--ik2)}
+.s2-rs .s2-rs-c .s2-rs-o{margin-top:auto;padding-top:18px;border-top:1px solid var(--hl);font:italic 400 18px/1.4 'Source Serif 4',Georgia,serif;color:var(--ik)}
+.s2-rs-c p:not(.s2-rs-o){margin-bottom:20px}
+@media(max-width:860px){.s2-rs-g{grid-template-columns:1fr}}
