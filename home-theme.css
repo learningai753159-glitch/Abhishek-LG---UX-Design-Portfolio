@@ -2476,3 +2476,12 @@ background:radial-gradient(900px 420px at 88% -8%,rgba(11,87,208,.13),transparen
 .s2-rs .s2-rs-c .s2-rs-o{margin-top:auto;padding-top:18px;border-top:1px solid var(--hl);font:italic 400 18px/1.4 'Source Serif 4',Georgia,serif;color:var(--ik)}
 .s2-rs-c p:not(.s2-rs-o){margin-bottom:20px}
 @media(max-width:860px){.s2-rs-g{grid-template-columns:1fr}}
+/* gaps: no "Became" label, check sits on the same line as the feature */
+#s2-more .s2-gp-v::before{content:none;display:none}
+#s2-more .s2-gp-v{display:flex;align-items:center;gap:12px}
+#s2-more .s2-gp-v i{flex:none;margin:0;vertical-align:0}
+/* chapter bar: all chapters fit on one line on desktop */
+.s2-barin{gap:2px;justify-content:space-between}
+.s2-barin a{padding:8px 12px;font-size:13.5px}
+.s2-scr img{object-position:left top}
+@media(max-width:1180px){.s2-barin{justify-content:flex-start}}
