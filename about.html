@@ -1655,6 +1655,13 @@ div.ab5-x{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .hw-pair i{font-style:normal;font-weight:500;color:var(--mu,#6B6F78)}
 .hw-lg:not(:has(img)){background:#fff!important;border:1px solid var(--ln)!important}
 .hw-pair i{font-size:18px;line-height:1;color:#4A4D55}
+/* logos: fixed box so tall marks (FigJam) are never cut; left-aligned; logo rows sit at the card bottom */
+.hw-lg img{width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important}
+.hw-s{display:flex;flex-direction:column}
+.hw-tools{margin-top:auto!important;padding-top:20px!important;justify-content:flex-start}
+.hw-tools li{align-items:flex-start!important;text-align:left!important}
+.hw-tools li .hw-lg{margin:0}
+.hw-lg:has(img){display:block!important}
 
 </style>
 </head>
