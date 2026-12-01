@@ -2593,3 +2593,4 @@ background:radial-gradient(900px 520px at 85% 0%,rgba(99,102,241,.28),transparen
 #s2-build .bd-cp{grid-template-columns:minmax(0,1.6fr) minmax(0,.75fr);align-items:start}
 @media(max-width:860px){#s2-build .bd-tools{grid-template-columns:1fr}#s2-build .bd-cp{grid-template-columns:1fr}}
 #s2-build .bd-ts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}#s2-build .bd-ts .bd-t{margin:0;white-space:nowrap}#s2-build .bd-cg h4{color:#8E97B0}
+.s2-mini{grid-template-columns:auto auto auto auto;justify-content:start;column-gap:12px}.s2-mini span:nth-of-type(1){margin-right:28px}
