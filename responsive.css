@@ -20,3 +20,9 @@ input,select,textarea{font-size:max(16px,1em)}
   #contact .ct-h{font-size:46px!important}
   #contact .em{padding:6px 6px 6px 18px!important;gap:10px!important}#contact .em-a{font-size:13px!important}#contact .em-c{padding:9px 13px!important;font-size:12.5px!important}
 }
+/* mobile type scale shared with homepage (case studies, projects, archive) */
+@media(max-width:600px){
+  body:not(:has(.ar)) main h1{font-size:34px!important;line-height:1.08!important;letter-spacing:-.03em!important}
+  body:not(:has(.ar)) main h2:not(.ct-h){font-size:28px!important;line-height:1.12!important}
+  body:not(:has(.ar)) main section{scroll-margin-top:70px}
+}

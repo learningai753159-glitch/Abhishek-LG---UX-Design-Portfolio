@@ -1860,6 +1860,73 @@ div.ab5-x{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
   .tk-h{font-size:26px!important}.tk-r b{font-size:16px!important}.tk-r ul li{font-size:14px!important}
 }
 
+/* ================= ABOUT MOBILE PASS 2 ================= */
+@media(max-width:600px){
+  .ap-ch{display:none!important}
+  /* hero */
+  .ab4-hero .w{text-align:center}
+  .ab3-k{font-size:11px!important;line-height:1.5!important;text-align:center}
+  .ab4-h1{font-size:32px!important;line-height:1.1!important;text-align:center;margin-left:auto;margin-right:auto}
+  .ab4-g{display:flex!important;flex-direction:column;align-items:center;gap:18px!important}
+  .ab4-me{order:-1;width:min(260px,72vw)!important;margin:6px auto 0!important}
+  .ab4-me img{width:100%!important;height:auto!important}
+  .ab4-l{text-align:center;display:flex;flex-direction:column;align-items:center}
+  .ab4-lead{font-size:15.5px!important;text-align:center}
+  .ab2-cta{justify-content:center!important;gap:10px!important}
+  .ab2-open{justify-content:center;margin-left:auto;margin-right:auto;font-size:11.5px!important}
+  .ab4-note{font-size:22px!important;text-align:center}
+  .ab4-r svg{display:none}
+  .ab9-sub{font-size:15px!important;line-height:1.55!important}
+  /* rounded cards, one size */
+  .hw-s,.hw-pc,.tk-r,.lc-ed,.lc-c,.ab5-r,.gl-f,.gl-sl,.gl-t img,.gl-t{border-radius:14px!important}
+  .lc-fr{border-radius:10px!important}
+  .hw-s{padding:16px 18px!important}
+  .hw-do{font-size:15.5px!important}
+  .hw-ai{font-size:13.5px!important}
+  /* carousels */
+  .mc{display:grid!important;grid-auto-flow:column;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;gap:12px!important;padding-bottom:4px}
+  .mc::-webkit-scrollbar{display:none}
+  .mc-pg{grid-template-rows:repeat(3,auto);grid-template-columns:none!important;grid-auto-columns:100%!important;column-gap:16px!important;row-gap:10px!important}
+  .mc-pg>*{scroll-snap-align:start}
+  .mc-pg>*:nth-child(3n+1){scroll-snap-align:start}
+  .mc-pk{grid-template-columns:none!important;grid-auto-columns:86%!important;grid-template-rows:none!important}
+  .mc-pk>*{scroll-snap-align:start;transition:opacity .35s;opacity:.45}
+  .mc-pk>.mc-on{opacity:1}
+  .mc-dots{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .mc-dots i{width:7px;height:7px;border-radius:50%;background:#C9D4EA;transition:all .3s}
+  .mc-dots i.on{width:20px;border-radius:999px;background:#0B57D0}
+  #ai-work .mc .hw-s{min-height:0}
+  /* toolkit as cards */
+  .tk-l.mc{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin-top:18px!important}
+  .tk-l.mc .tk-r{background:#fff;border:1px solid #D5E0F5!important;box-shadow:0 12px 32px -22px rgba(11,87,208,.35);padding:18px!important;display:flex!important;flex-direction:column;align-items:stretch;gap:14px}
+  .tk-l.mc .tk-r ul{display:grid!important;grid-template-columns:1fr 1fr;gap:12px 10px!important}
+  .tk-r ul li{font-size:13.5px!important;gap:8px!important}
+  .tk-r ul img{width:22px!important;height:22px!important}
+  /* proof cards: stacked, spaced */
+  .hw-proof{display:flex!important;flex-direction:column;gap:16px!important;margin-top:36px!important}
+  .hw-pc{padding:18px!important}
+  .hw-pc h3{font-size:17px!important}
+  .hw-pc .hw-do{font-size:14.5px!important}
+  /* education */
+  .lc-grid{display:block!important}
+  .lc-ed{display:grid!important;grid-template-columns:auto 1fr auto;grid-template-areas:"cap k yr" "cap b yr" "cap s yr";column-gap:14px;row-gap:2px;align-items:center;padding:18px!important;min-height:0!important;margin-bottom:14px}
+  .lc-ed .lc-cap{position:static!important;grid-area:cap;width:34px!important;height:34px!important;align-self:center}
+  .lc-ed .lc-k{grid-area:k}
+  .lc-ed b{grid-area:b;font-size:30px!important;line-height:1!important}
+  .lc-ed span{grid-area:s;font-size:13.5px!important}
+  .lc-ed em{grid-area:yr;position:static!important;font-size:28px!important;align-self:center}
+  .lc-row{display:flex!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+  .lc-row::-webkit-scrollbar{display:none}
+  .lc-row .lc-c{flex:0 0 60%;scroll-snap-align:start;padding:8px!important}
+  .lc-row .lc-fr{height:auto!important;aspect-ratio:4/3}
+  .lc-c .lc-cp em{display:none!important}
+  .lc-c .lc-cp b{font-size:14.5px!important}
+  .lc-c .lc-cp small{font-size:11px!important}
+}
+
+@media(min-width:601px){.lc-row{display:contents}}
+@media(max-width:600px){#learn.ab9-p{padding-top:56px!important}}
+
 </style>
 </head>
 <body id="top">
@@ -1907,7 +1974,7 @@ div.ab5-x{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 <div class="ab9-top rv"><h2 class="ab9-h2">Education and certificates</h2></div>
 <div class="lc-grid">
 <div class="lc-ed rv"><svg class="lc-cap" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 18 24 9l20 9-20 9z"/><path d="M12 22v9c0 3 5.4 6 12 6s12-3 12-6v-9"/><path d="M44 18v11"/></svg><p class="lc-k">Education</p><b>MBA</b><span>East West College of Management</span><em>2016</em></div>
-<a class="lc-c lc-a rv" style="--d:1" href="assets/certs/outskill-genai-mastermind-2026.jpg" target="_blank" rel="noopener"><span class="lc-fr"><img src="assets/certs/outskill-genai-mastermind-2026.jpg" alt="Generative AI Mastermind certificate" loading="lazy" decoding="async"></span><span class="lc-cp"><span><b>Generative AI Mastermind</b><small>Outskill · 2026</small></span><em>View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></em></span></a><a class="lc-c lc-b rv" style="--d:2" href="assets/certs/uxgorilla-ux-immersion-2022.jpg" target="_blank" rel="noopener"><span class="lc-fr"><img src="assets/certs/uxgorilla-ux-immersion-2022.jpg" alt="UX Immersion certificate" loading="lazy" decoding="async"></span><span class="lc-cp"><span><b>UX Immersion</b><small>UX Gorilla · 2022</small></span><em>View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></em></span></a><a class="lc-c lc-c rv" style="--d:3" href="assets/certs/aspiregate-ui-ux-2019.jpg" target="_blank" rel="noopener"><span class="lc-fr"><img src="assets/certs/aspiregate-ui-ux-2019.jpg" alt="UI UX Designing certificate" loading="lazy" decoding="async"></span><span class="lc-cp"><span><b>UI UX Designing</b><small>Aspire Gate, Bengaluru · 2019</small></span><em>View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></em></span></a>
+<div class="lc-row"><a class="lc-c lc-a rv" style="--d:1" href="assets/certs/outskill-genai-mastermind-2026.jpg" target="_blank" rel="noopener"><span class="lc-fr"><img src="assets/certs/outskill-genai-mastermind-2026.jpg" alt="Generative AI Mastermind certificate" loading="lazy" decoding="async"></span><span class="lc-cp"><span><b>Generative AI Mastermind</b><small>Outskill · 2026</small></span><em>View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></em></span></a><a class="lc-c lc-b rv" style="--d:2" href="assets/certs/uxgorilla-ux-immersion-2022.jpg" target="_blank" rel="noopener"><span class="lc-fr"><img src="assets/certs/uxgorilla-ux-immersion-2022.jpg" alt="UX Immersion certificate" loading="lazy" decoding="async"></span><span class="lc-cp"><span><b>UX Immersion</b><small>UX Gorilla · 2022</small></span><em>View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></em></span></a><a class="lc-c lc-c rv" style="--d:3" href="assets/certs/aspiregate-ui-ux-2019.jpg" target="_blank" rel="noopener"><span class="lc-fr"><img src="assets/certs/aspiregate-ui-ux-2019.jpg" alt="UI UX Designing certificate" loading="lazy" decoding="async"></span><span class="lc-cp"><span><b>UI UX Designing</b><small>Aspire Gate, Bengaluru · 2019</small></span><em>View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></em></span></a></div>
 </div>
 </div></section>
 
@@ -1937,5 +2004,35 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 })();</script>
 <script>(function(){var b=document.querySelector('.abg');if(!b)return;requestAnimationFrame(function(){document.body.classList.add('hq-on')});if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var tk=false;function f(){tk=false;var H=document.documentElement.scrollHeight-innerHeight;b.style.setProperty('--sp',H>0?scrollY/H:0)}addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(f)}},{passive:true});f();if(matchMedia('(hover: hover)').matches){addEventListener('mousemove',function(e){b.style.setProperty('--mx',(e.clientX/innerWidth-.5)*2);b.style.setProperty('--my',(e.clientY/innerHeight-.5)*2)})}})();</script>
 <script>(function(){var g=document.querySelector('.gl-g');if(!g)return;var sl=[].slice.call(g.querySelectorAll('.gl-sl')),th=[].slice.call(g.querySelectorAll('.gl-t')),pr=g.querySelector('.gl-pr i'),cur=0,tm=null,D=4200,vis=false,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;function show(n){sl[cur].classList.remove('on');th[cur].classList.remove('on');cur=(n+sl.length)%sl.length;sl[cur].classList.add('on');th[cur].classList.add('on');var im=sl[(cur+1)%sl.length].querySelector('img');if(im)im.loading='eager';if(pr){pr.style.transition='none';pr.style.width='0';pr.offsetWidth;if(!rm){pr.style.transition='width '+D+'ms linear';pr.style.width='100%'}}}function play(){stop();if(rm||!vis)return;show(cur);tm=setInterval(function(){show(cur+1)},D)}function stop(){if(tm){clearInterval(tm);tm=null}}th.forEach(function(b,i){b.addEventListener('click',function(){show(i);play()})});g.addEventListener('mouseenter',function(){stop();if(pr){pr.style.transition='none'}});g.addEventListener('mouseleave',play);new IntersectionObserver(function(e){vis=e[0].isIntersecting;vis?play():stop()},{threshold:.3}).observe(g)})();</script>
+<script>(function(){
+var mq=matchMedia('(max-width:600px)');if(!mq.matches)return;
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function setup(el,paged){
+  if(!el||el.dataset.mc)return;el.dataset.mc=1;el.classList.add('mc',paged?'mc-pg':'mc-pk');
+  var items=[].slice.call(el.children);
+  var pages=paged?Math.ceil(items.length/3):items.length;
+  var dots=document.createElement('div');dots.className='mc-dots';dots.setAttribute('aria-hidden','true');
+  for(var i=0;i<pages;i++){var d=document.createElement('i');dots.appendChild(d)}
+  el.parentNode.insertBefore(dots,el.nextSibling);
+  var cur=0;
+  function target(i){return paged?i*el.clientWidth:items[i].offsetLeft-items[0].offsetLeft}
+  function go(i){cur=(i+pages)%pages;el.scrollTo({left:target(cur),behavior:rm?'auto':'smooth'})}
+  function mark(){var x=el.scrollLeft,best=0,bd=1e9;for(var i=0;i<pages;i++){var d=Math.abs(target(i)-x);if(d<bd){bd=d;best=i}}cur=best;
+    [].forEach.call(dots.children,function(d,i){d.className=i===best?'on':''});
+    if(!paged)items.forEach(function(it,i){it.classList.toggle('mc-on',i===best)})}
+  var t;el.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(mark,60)},{passive:true});
+  var hold=0;['touchstart','pointerdown'].forEach(function(e){el.addEventListener(e,function(){hold=Date.now()},{passive:true})});
+  mark();
+  if(!rm)setInterval(function(){if(Date.now()-hold<6000)return;var r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;go(cur+1)},4500);
+}
+function init(){
+  setup(document.querySelector('#how .hw-6'),true);
+  setup(document.querySelector('#how .hw-3'),false);
+  setup(document.querySelector('#ai-work .hw-steps'),false);
+  setup(document.querySelector('.tk-l'),false);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
 </body>
 </html>
