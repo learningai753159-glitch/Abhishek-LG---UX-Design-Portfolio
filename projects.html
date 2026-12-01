@@ -1065,6 +1065,14 @@ a.wf-i[href="ux-not-screens.html"] .wf-k{color:var(--blue);font-weight:500}
 .abm li img{filter:none}
 @media(min-width:861px){.abw{align-items:stretch!important}.abw-p{height:auto!important;min-height:520px}}
 @media(min-width:861px){.abw-tx{padding-bottom:0!important}}
+/* About photo: no box, soft gradient that melts into the page, straight bottom */
+.abw-p{background:none!important;border-radius:0!important;overflow:visible!important;box-shadow:none!important;border:0!important}
+.abw-p::before{content:"";position:absolute;inset:-60px -40px 0;background:linear-gradient(0deg,#E6EEFB 0%,#EEF3FC 35%,rgba(244,246,250,0) 100%);-webkit-mask:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);pointer-events:none}
+.abw-wash{background:radial-gradient(circle,rgba(11,87,208,.08) 0,rgba(11,87,208,.03) 45%,transparent 70%)}
+.abw-sk{overflow:visible}
+.abw-me{max-height:100%;clip-path:inset(0 0 0 0)}
+@media(max-width:860px){.abw-sk{inset:0;height:100%;aspect-ratio:auto}}
+@media(max-width:860px){.abw-p::before{inset:-60px 0 0}}
 
 body{background:#F5F5F3}
 .pj-h{padding:140px 0 48px}
